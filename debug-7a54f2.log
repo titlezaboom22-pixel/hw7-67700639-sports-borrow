@@ -1,0 +1,32 @@
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772361678470}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772361678473}
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772361680127}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772361680133}
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772361792419}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772361792423}
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772361906942}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772361906949}
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772362033380}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772362033386}
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772362036258}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772362036273}
+{"sessionId":"7a54f2","hypothesisId":"A,C","location":"auth.php:entry","message":"POST received","data":{"username_len":5,"password_len":4,"post_keys":["username","password"]},"timestamp":1772362047924}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"auth.php:after_fetch","message":"User lookup","data":{"user_found":true},"timestamp":1772362047931}
+{"sessionId":"7a54f2","hypothesisId":"B","location":"auth.php:password_verify","message":"Password check","data":{"password_ok":false,"user_found":true},"timestamp":1772362047979}
+{"sessionId":"7a54f2","hypothesisId":"A,C","location":"auth.php:entry","message":"POST received","data":{"username_len":5,"password_len":3,"post_keys":["username","password"]},"timestamp":1772362051336}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"auth.php:after_fetch","message":"User lookup","data":{"user_found":true},"timestamp":1772362051338}
+{"sessionId":"7a54f2","hypothesisId":"B","location":"auth.php:password_verify","message":"Password check","data":{"password_ok":true,"user_found":true},"timestamp":1772362051389}
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772362055176}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772362055178}
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772362110810}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772362110818}
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772362224702}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772362224704}
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772362352554}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772362352557}
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772362475144}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772362475149}
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772362476278}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772362476282}
+{"sessionId":"7a54f2","hypothesisId":"A,B,C","location":"api\/borrows.php:list_borrowed","message":"list_borrowed started","data":{"action":"list_borrowed"},"timestamp":1772362481726}
+{"sessionId":"7a54f2","hypothesisId":"A","location":"api\/borrows.php:catch","message":"PDOException","data":{"error":"SQLSTATE[42S22]: Column not found: 1054 Unknown column 'b.borrower_name' in 'field list'"},"timestamp":1772362481742}
